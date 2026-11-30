@@ -177,19 +177,19 @@ a:focus-visible {
 
 .band {
   width: 100%;
-  padding-block: 48px;
+  padding-block: 36px;
 }
 
 .band-hero {
-  padding-block: 20px 44px;
+  padding-block: 20px 36px;
 }
 
 .band-tight-top {
-  padding-top: 8px;
+  padding-top: 6px;
 }
 
 .band-dark + .band-dark {
-  padding-top: 8px;
+  padding-top: 6px;
 }
 
 .band-compact {
@@ -812,6 +812,24 @@ a.btn-frosted:focus-visible {
   border-left: 1px solid rgba(255, 255, 255, 0.10);
 }
 
+/* Standalone Proof Metric Cards (Homepage Section 4) */
+.proof-card {
+  background: var(--surface-deep);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  transition: border-color 160ms ease;
+}
+
+.proof-card:hover {
+  border-color: var(--border-hover);
+}
+
 .proof-kicker {
   font-family: var(--font-mono);
   font-size: 13px;
@@ -885,7 +903,7 @@ a.btn-frosted:focus-visible {
 }
 
 .vbar-studio {
-  background: linear-gradient(180deg, #D3D3D3, #707070);
+  background: linear-gradient(180deg, #636366, #3A3A3C);
 }
 
 .vbar-label {
