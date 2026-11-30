@@ -453,6 +453,10 @@ a:focus-visible {
   color: var(--text);
 }
 
+.prose-header .hero-title {
+  font-size: clamp(30px, 3.2vw, 42px);
+}
+
 .section-h2 {
   margin: 0;
   padding-bottom: 0.04em;
