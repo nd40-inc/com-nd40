@@ -1906,3 +1906,19 @@ a.btn-frosted:focus-visible {
     z-index: 1;
   }
 }
+
+/* Timeline section label: same 16px gap as .section-intro */
+.eyebrow + .velocity-heading {
+  margin-top: 16px;
+}
+
+/* Short pages: the footer reaches the bottom of tall screens */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > main {
+  flex: 1 0 auto;
+}
