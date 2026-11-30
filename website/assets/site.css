@@ -177,14 +177,18 @@ a:focus-visible {
 
 .band {
   width: 100%;
-  padding-block: 56px;
+  padding-block: 48px;
 }
 
 .band-hero {
-  padding-block: 20px 56px;
+  padding-block: 20px 44px;
 }
 
 .band-tight-top {
+  padding-top: 8px;
+}
+
+.band-dark + .band-dark {
   padding-top: 8px;
 }
 
