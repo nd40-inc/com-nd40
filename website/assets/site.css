@@ -1388,6 +1388,10 @@ a.btn-frosted:focus-visible {
   color: var(--light-secondary);
 }
 
+.hl-pink {
+  color: #FF2D87;
+}
+
 .cmp-x {
   margin: 0;
   font-family: var(--font-display);
