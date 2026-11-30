@@ -45,11 +45,11 @@
 }
 
 :root {
-  --bg: #1F2125;
-  --surface-deep: #161617;
-  --surface-black: #111111;
-  --surface-card: #26292E;
-  --surface-subtle: #2B2D33;
+  --bg: #111113;
+  --surface-deep: #1C1C1E;
+  --surface-black: #0A0A0B;
+  --surface-card: #242426;
+  --surface-subtle: #2C2C2E;
 
   --text: #F5F5F7;
   --text-secondary: #86868B;
@@ -240,7 +240,7 @@ a:focus-visible {
   top: 0;
   z-index: 100;
   min-height: 52px;
-  background: rgba(31, 33, 37, 0.82);
+  background: rgba(17, 17, 19, 0.84);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   backdrop-filter: saturate(180%) blur(20px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
@@ -875,12 +875,12 @@ a.btn-frosted:focus-visible {
 
 .proof-mult {
   font-family: var(--font-display);
-  font-size: clamp(46px, 5vw, 66px);
+  font-size: clamp(42px, 4.2vw, 52px);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.03em;
   font-variant-numeric: tabular-nums;
-  color: var(--text);
+  color: #FF2D87;
   margin-top: 4px;
 }
 
@@ -1142,7 +1142,7 @@ a.btn-frosted:focus-visible {
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.015em;
-  color: var(--light-text);
+  color: var(--text);
   margin: 0;
 }
 
@@ -1156,27 +1156,30 @@ a.btn-frosted:focus-visible {
   color: var(--chart-blue);
 }
 
+.hl-green {
+  color: var(--ultra-green);
+}
+
 .velocity-card {
-  margin-top: 32px;
-  background: var(--light-card);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  margin-top: 28px;
+  background: var(--surface-deep);
+  border: 1px solid var(--border);
   border-radius: var(--radius-card);
   padding: 40px 44px 36px 72px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
 }
 
 .velocity-plot {
   position: relative;
   height: 240px;
-  border-left: 1px solid #D2D2D7;
-  border-bottom: 1px solid #D2D2D7;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .velocity-gridline {
   position: absolute;
   left: 0;
   right: 0;
-  border-top: 1px solid #E5E5EA;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .velocity-ylabel {
@@ -1186,7 +1189,7 @@ a.btn-frosted:focus-visible {
   padding-right: 12px;
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--light-secondary);
+  color: var(--text-tertiary);
 }
 
 .velocity-dot-plan {
@@ -1208,7 +1211,7 @@ a.btn-frosted:focus-visible {
   border-radius: 50%;
   width: 12px;
   height: 12px;
-  background: var(--apple-green);
+  background: var(--ultra-green);
 }
 
 .velocity-callout-manta {
@@ -1220,7 +1223,7 @@ a.btn-frosted:focus-visible {
   font-size: 15px;
   font-weight: 600;
   line-height: 1.35;
-  color: var(--light-text);
+  color: var(--text);
 }
 
 .velocity-callout-plan {
@@ -1233,7 +1236,7 @@ a.btn-frosted:focus-visible {
   font-size: 15px;
   font-weight: 500;
   line-height: 1.35;
-  color: var(--light-secondary);
+  color: var(--text-tertiary);
 }
 
 .velocity-xaxis {
@@ -1241,7 +1244,7 @@ a.btn-frosted:focus-visible {
   height: 30px;
   font-family: var(--font-mono);
   font-size: 13px;
-  color: var(--light-secondary);
+  color: var(--text-tertiary);
 }
 
 @media (max-width: 734px) {
@@ -1287,7 +1290,7 @@ a.btn-frosted:focus-visible {
 .cs-stat-num {
   font-family: var(--font-display);
   font-size: clamp(28px, 2.8vw, 38px);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
@@ -1394,6 +1397,42 @@ a.btn-frosted:focus-visible {
 
 .hl-pink {
   color: #FF2D87;
+}
+
+.feature-stat-head {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.feature-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(42px, 4.2vw, 52px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.feature-stat-word {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.eq-dim {
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+.eq-arrow {
+  color: var(--text-secondary);
+  margin-inline: 2px;
 }
 
 .cmp-x {
@@ -1548,7 +1587,7 @@ a.btn-frosted:focus-visible {
   }
 }
 
-/* Domains (work.html light-band cards & WCAG AA chips) */
+/* Domains (work.html unified dark cards & day-glo capability chips) */
 .cap-legend {
   display: flex;
   flex-wrap: wrap;
@@ -1564,23 +1603,34 @@ a.btn-frosted:focus-visible {
   font-weight: 500;
   letter-spacing: 0.01em;
   line-height: 1.35;
+  border: 1px solid transparent;
 }
 
-.band-light .cap-sim     { background: #E1F0FF; color: #0055B3; }
-.band-light .cap-sense   { background: #DFF5E3; color: #006B14; }
-.band-light .cap-predict { background: #FFEBD9; color: #A64200; }
-.band-light .cap-opt     { background: #EDE8FF; color: #522EC9; }
-.band-light .cap-gen     { background: #DDF3F5; color: #006670; }
+.cap-sim     { background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.30); color: #38BDF8; }
+.cap-sense   { background: rgba(0, 217, 89, 0.13);   border-color: rgba(0, 217, 89, 0.30);   color: #00D959; }
+.cap-predict { background: rgba(255, 159, 10, 0.14); border-color: rgba(255, 159, 10, 0.32); color: #FF9F0A; }
+.cap-opt     { background: rgba(192, 132, 252, 0.14); border-color: rgba(192, 132, 252, 0.32); color: #C084FC; }
+.cap-gen     { background: rgba(255, 45, 135, 0.14); border-color: rgba(255, 45, 135, 0.32); color: #FF2D87; }
+
+.band-light .cap-sim     { background: #E1F0FF; border-color: transparent; color: #0055B3; }
+.band-light .cap-sense   { background: #DFF5E3; border-color: transparent; color: #006B14; }
+.band-light .cap-predict { background: #FFEBD9; border-color: transparent; color: #A64200; }
+.band-light .cap-opt     { background: #EDE8FF; border-color: transparent; color: #522EC9; }
+.band-light .cap-gen     { background: #DDF3F5; border-color: transparent; color: #006670; }
 
 .domain-card {
-  background: var(--light-card);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: var(--surface-deep);
+  border: 1px solid var(--border);
   border-radius: var(--radius-card);
   padding: 28px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
   display: flex;
   flex-direction: column;
   gap: 14px;
+  transition: border-color 160ms ease;
+}
+
+.domain-card:hover {
+  border-color: var(--border-hover);
 }
 
 .domain-title {
@@ -1589,6 +1639,16 @@ a.btn-frosted:focus-visible {
   font-size: 20px;
   font-weight: 600;
   line-height: 1.22;
+  color: var(--text);
+}
+
+.band-light .domain-card {
+  background: var(--light-card);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.band-light .domain-title {
   color: var(--light-text);
 }
 
