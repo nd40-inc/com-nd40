@@ -1074,6 +1074,10 @@ a.btn-frosted:focus-visible {
   border-color: var(--border-hover);
 }
 
+.feature-card .card-h3 {
+  text-align: center;
+}
+
 .feature-diagram {
   display: flex;
   flex-direction: column;
