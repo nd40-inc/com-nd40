@@ -813,6 +813,39 @@ a.btn-frosted:focus-visible {
 }
 
 /* Standalone Proof Metric Cards (Homepage Section 4) */
+.proof-cards3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 899px) {
+  .proof-cards3 {
+    gap: 12px;
+  }
+  .proof-cards3 .proof-card {
+    padding: 24px 12px;
+  }
+  .proof-cards3 .vbar-chart {
+    grid-template-columns: repeat(2, 54px);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .proof-cards3 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .proof-cards3 .proof-card {
+    padding: 28px 20px;
+  }
+  .proof-cards3 .vbar-chart {
+    grid-template-columns: repeat(2, 68px);
+    gap: 20px;
+  }
+}
+
 .proof-card {
   background: var(--surface-deep);
   border: 1px solid var(--border);
