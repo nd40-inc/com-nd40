@@ -52,7 +52,7 @@
   --surface-subtle: #2C2C2E;
 
   --text: #F5F5F7;
-  --text-secondary: #86868B;
+  --text-secondary: #8E8E93;
   --text-body: #A1A1A6;
   --text-tertiary: #8E8E93;
 
@@ -1893,5 +1893,16 @@ a.btn-frosted:focus-visible {
 @media (max-width: 440px) {
   .footer-nav {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Phones: keep "Request access" in the logo row, always fully visible */
+@media (max-width: 734px) {
+  .site-nav a.nav-cta {
+    position: absolute;
+    top: 9px;
+    right: 6.25%;
+    margin-left: 0;
+    z-index: 1;
   }
 }
