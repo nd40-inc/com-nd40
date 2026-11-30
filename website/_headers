@@ -11,6 +11,3 @@
 
 /assets/site.css
   Cache-Control: public, max-age=0, must-revalidate
-
-/v02/assets/site.css
-  Cache-Control: public, max-age=0, must-revalidate
