@@ -595,27 +595,25 @@ a.btn {
 
 a.btn-blue {
   background: var(--apple-blue);
-  border: 1px solid var(--apple-blue);
+  border: none;
   color: #FFFFFF;
 }
 
 a.btn-blue:hover,
 a.btn-blue:focus-visible {
   background: var(--apple-blue-hover);
-  border-color: var(--apple-blue-hover);
   color: #FFFFFF;
 }
 
 a.btn-frosted {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: #2C2C2E;
+  border: none;
   color: #F5F5F7;
 }
 
 a.btn-frosted:hover,
 a.btn-frosted:focus-visible {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.36);
+  background: #3A3A3C;
   color: #FFFFFF;
 }
 
@@ -1058,7 +1056,8 @@ a.btn-frosted:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 640px;
+  flex: 1 1 320px;
+  min-width: 0;
 }
 
 @media (max-width: 734px) {
