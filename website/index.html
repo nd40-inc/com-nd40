@@ -21,6 +21,46 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+:root {
+  --bg: #131313;
+  --surface-deep: rgba(255, 255, 255, 0.032);
+  --surface-card: rgba(255, 255, 255, 0.055);
+  --surface-subtle: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-hover: rgba(255, 255, 255, 0.17);
+}
+#study-nav {
+  background: rgba(19, 19, 19, 0.72);
+}
+.promo-ribbon, .light-card, .bento-tile, .proof-card, .trust-card, .cta-showcase {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.048) 0%, rgba(255, 255, 255, 0.022) 100%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.site-footer {
+  background: rgba(255, 255, 255, 0.02);
+}
+.vbar-track {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.vbar-manta {
+  background: rgba(46, 173, 91, 0.56);
+  border: 1px solid rgba(102, 219, 142, 0.52);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 0 14px rgba(46, 173, 91, 0.14);
+}
+.vbar-studio {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.vbar-val-manta {
+  color: #4CC37A;
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -30,8 +70,9 @@
 <a class="brand" href="/" aria-label="Nd40 home" aria-current="page"><span aria-hidden="true"><span style="letter-spacing: -0.015em">N</span><span style="letter-spacing: -0.005em">d</span><span class="brand-num">40</span></span></a>
 <nav class="site-nav" aria-label="Primary">
 <a href="/" aria-current="page">Home</a>
+<a href="/platform">Platform</a>
 <a href="/work">Domains</a>
-<a href="/case-studies">Cases</a>
+<a href="/case-studies">Impact</a>
 <a href="/careers">Careers</a>
 <a href="/contact">Contact</a>
 <a class="nav-cta" href="/request-access">Request access</a>
@@ -153,6 +194,10 @@
 <h3 class="bento-label">Repository-native record</h3>
 <p class="bento-desc">Deliverables, project stages, changes, and handoffs stay inside your existing repository workflow with full auditability.</p>
 </article>
+</div>
+
+<div class="actions-row actions-center" style="margin-top: 28px">
+<a class="btn btn-frosted" href="/platform">Explore the MANTA platform</a>
 </div>
 </div>
 </section>
@@ -284,7 +329,8 @@
 <div class="footer-col">
 <h2 class="footer-heading">Platform</h2>
 <ul class="footer-list">
-<li><a href="/case-studies">Cases</a></li>
+<li><a href="/platform">MANTA</a></li>
+<li><a href="/case-studies">Impact</a></li>
 <li><a href="/request-access">Request</a></li>
 </ul>
 </div>

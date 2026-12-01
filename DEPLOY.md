@@ -20,7 +20,7 @@ From the repo root:
 npx wrangler deploy --dry-run
 ```
 
-Expect it to read about 24–26 asset files from `./website` (`_headers` is processed as a Cloudflare Assets config file rather than served directly). If the count is very different from that, stop and report.
+Expect it to read about 25–27 asset files from `./website` (`_headers` is processed as a Cloudflare Assets config file rather than served directly). If the count is very different from that, stop and report.
 
 ## 2. Deploy
 
@@ -35,7 +35,7 @@ Check each of these against `https://nd40.com`:
 | Request | Expected |
 |---|---|
 | `/` | 200, the home page with six cards |
-| `/work`, `/case-studies`, `/careers`, `/contact`, `/request-access`, `/terms`, `/privacy`, `/security` | 200 each |
+| `/platform`, `/work`, `/case-studies`, `/careers`, `/contact`, `/request-access`, `/terms`, `/privacy`, `/security` | 200 each |
 | `/assets/site.css` | 200, `text/css` |
 | `/assets/fonts/oxanium.woff2` | 200, `Cache-Control: public, max-age=31536000, immutable` |
 | `/favicon.ico`, `/favicon.svg` | 200 |
